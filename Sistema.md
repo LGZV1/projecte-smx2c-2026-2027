@@ -25,27 +25,45 @@
 ## Tipus:
 
 1A. Programari/servidor
+
 2B. Programari
+
 3C. Programari/servidor
+
 4D. Programari/servei
+
 5E. Programari/servei
+
 6F. Programari
+
 7G. Programari
+
 8H. Maquinari
+
 9I. Maquinari/programari
+
 10J. Servei cloud
 
 ## Funció:
 
 1A. Permet compartir informació interna.
+
 2B. Emmagatzema usuaris i informació empresarial.
+
 3C. Allotja la pàgina web de FerroNetwork.
+
 4D. Permet connexions remotes segures.
+
 5E. Detecta i ajuda a respondre davant amenaces en els equips.
+
 6F. Comprova la identitat dels usuaris.
+
 7G. Protegeix la informació i les contrasenyes.
+
 8H. Ordinadors i dispositius utilitzats pels treballadors.
+
 9I. Gestionen i controlen les connexions de xarxa.
+
 10J. Facilita la col·laboració i organització del treball.
 
 ## Components interns:
@@ -66,25 +84,41 @@
 ## Component 1:
 
 1A. Intranet
+
 2B. Intranet
+
 3C. VPN Proton
+
 4D. VPN Proton
+
 5E. Firewall
+
 6F. Huntress
+
 7G. SALT
+
 8H. Atlassian
+
 9I. Pàgina web
 
 ## Component 2:
 
 1A. Servidors
+
 2B. Usuaris autoritzats
+
 3C. Intranet
+
 4D. Firewall
+
 5E. Intranet
+
 6F. Equips informàtics
+
 7G. Sistema de contrasenyes
+
 8H. Treballadors
+
 9I. Clients
 
 Relació i interacció
