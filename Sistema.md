@@ -152,8 +152,13 @@ Actor
 
 Funció
 1A.Gestiona servidors, usuaris i permisos.
+
 2B.Supervisa amenaces i protegeix la infraestructura.
+
 3C.Utilitza la intranet i les eines col·laboratives.
+
 4D.Consulta informació i supervisa el funcionament.
+
 5E.Accedeix a la web per a realitzar sol·licituds o compres.
+
 6F.Proporcionen serveis com VPN, seguretat i emmagatzematge cloud.
