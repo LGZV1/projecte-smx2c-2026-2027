@@ -3,15 +3,23 @@
 ## Components:
 
 1A. Servidor d'intranet.
+
 2B. Base de dades
 
 3C. Servidor web
+
 4D. VPN Proton
+
 5E. Sistema de seguretat Huntress
+
 6F. Sistema d'autenticació
+
 7G. Sistema de xifratge i hashing amb SALT
+
 8H. Equips informàtics
+
 9I. Encaminador i firewall
+
 10J. Plataforma Atlassian
 
 ## Tipus:
