@@ -143,11 +143,17 @@ Relació i interacció
 
 ### Qui utilitza el sistema
 Actor
+
 1A.Administrador de sistemes
+
 2B.Tècnic de ciberseguretat
+
 3C.Treballador de FerroNetwork
+
 4D.Director de l'empresa
+
 5E.Client
+
 6F.Proveïdors externs
 
 Funció
