@@ -1,116 +1,116 @@
-## Componentes individuales del sistema
+## Components individuals del sistema
 
-## Componentes:
+## Components:
 
-1A. Servidor de intranet  
-2B. Base de datos  
-3C. Servidor web  
-4D. VPN Proton  
-5E. Sistema de seguridad Huntress  
-6F. Sistema de autenticación  
-7G. Sistema de cifrado y hashing con SALT  
-8H. Equipos informáticos  
-9I. Router y firewall  
-10J. Plataforma Atlassian  
+1A. Servidor d'intranet
+2B. Base de dades
+3C. Servidor web
+4D. VPN Proton
+5E. Sistema de seguretat Huntress
+6F. Sistema d'autenticació
+7G. Sistema de xifratge i hashing amb SALT
+8H. Equips informàtics
+9I. Encaminador i firewall
+10J. Plataforma Atlassian
 
-## Tipo:
+## Tipus:
 
-1A. Software/servidor  
-2B. Software  
-3C. Software/servidor  
-4D. Software/servicio  
-5E. Software/servicio  
-6F. Software  
-7G. Software  
-8H. Hardware  
-9I. Hardware/software  
-10J. Servicio cloud  
+1A. Programari/servidor
+2B. Programari
+3C. Programari/servidor
+4D. Programari/servei
+5E. Programari/servei
+6F. Programari
+7G. Programari
+8H. Maquinari
+9I. Maquinari/programari
+10J. Servei cloud
 
-## Función:
+## Funció:
 
-1A. Permite compartir información interna.  
-2B. Almacena usuarios e información empresarial.  
-3C. Aloja la página web de FerroNetwork.  
-4D. Permite conexiones remotas seguras.  
-5E. Detecta y ayuda a responder ante amenazas en los equipos.  
-6F. Comprueba la identidad de los usuarios.  
-7G. Protege la información y las contraseñas.  
-8H. Ordenadores y dispositivos utilizados por los trabajadores.  
-9I. Gestionan y controlan las conexiones de red.  
-10J. Facilita la colaboración y organización del trabajo.  
+1A. Permet compartir informació interna.
+2B. Emmagatzema usuaris i informació empresarial.
+3C. Allotja la pàgina web de FerroNetwork.
+4D. Permet connexions remotes segures.
+5E. Detecta i ajuda a respondre davant amenaces en els equips.
+6F. Comprova la identitat dels usuaris.
+7G. Protegeix la informació i les contrasenyes.
+8H. Ordinadors i dispositius utilitzats pels treballadors.
+9I. Gestionen i controlen les connexions de xarxa.
+10J. Facilita la col·laboració i organització del treball.
 
-## Componentes internos:
+## Components interns:
 
-- Servidor de intranet.
-- Base de datos empresarial.
-- Sistema de autenticación.
-- Equipos informáticos.
-- Firewall de la red.
+- Servidor d'intranet.
+- Base de dades empresarial.
+- Sistema d'autenticació.
+- Equips informàtics.
+- Firewall de la xarxa.
 
-## Componentes externos:
+## Components externs:
 
-- Proton VPN como proveedor de servicio.
-- Huntress como plataforma de seguridad.
-- Atlassian como plataforma de colaboración.
-- Clientes que acceden a la página web.
+- Proton VPN com a proveïdor de servei.
+- Huntress com a plataforma de seguretat.
+- Atlassian com a plataforma de col·laboració.
+- Clients que accedeixen a la pàgina web.
 
-## Componente 1:
+## Component 1:
 
-1A. Intranet  
-2B. Intranet  
-3C. VPN Proton  
-4D. VPN Proton  
-5E. Firewall  
-6F. Huntress  
-7G. SALT  
-8H. Atlassian  
-9I. Página web  
+1A. Intranet
+2B. Intranet
+3C. VPN Proton
+4D. VPN Proton
+5E. Firewall
+6F. Huntress
+7G. SALT
+8H. Atlassian
+9I. Pàgina web
 
-## Componente 2:
+## Component 2:
 
-1A. Servidores  
-2B. Usuarios autorizados  
-3C. Intranet  
-4D. Firewall  
-5E. Intranet  
-6F. Equipos informáticos  
-7G. Sistema de contraseñas  
-8H. Trabajadores  
-9I. Clientes
+1A. Servidors
+2B. Usuaris autoritzats
+3C. Intranet
+4D. Firewall
+5E. Intranet
+6F. Equips informàtics
+7G. Sistema de contrasenyes
+8H. Treballadors
+9I. Clients
 
-Relación e interacción
+Relació i interacció
 
-1A. Los servidores se conectan a la intranet para compartir información entre ellos.
+1A. Els servidors es connecten a la intranet per a compartir informació entre ells.
 
-2B. Los usuarios pueden acceder a la información interna siempre que tengan autorización.
+2B. Els usuaris poden accedir a la informació interna sempre que tinguin autorització.
 
-3C. La VPN permite que los trabajadores se conecten a la red interna desde otras ubicaciones de forma protegida.
+3C. La VPN permet que els treballadors es connectin a la xarxa interna des d'altres ubicacions de forma protegida.
 
-4D. Las conexiones remotas deben pasar por los controles de seguridad de la red.
+4D. Les connexions remotes han de passar pels controls de seguretat de la xarxa.
 
-5E. Controla las conexiones que pueden acceder a la infraestructura interna.
+5E. Controla les connexions que poden accedir a la infraestructura interna.
 
-6F. Supervisa los dispositivos para detectar posibles amenazas y problemas de seguridad.
+6F. Supervisa els dispositius per a detectar possibles amenaces i problemes de seguretat.
 
-7G. Se utiliza durante el almacenamiento de contraseñas mediante hashing para dificultar su recuperación si se produce un robo.
+7G. S'utilitza durant l'emmagatzematge de contrasenyes mitjançant hashing per a dificultar la seva recuperació si es produeix un robatori.
 
-8H. Permite que los trabajadores colaboren, compartan información y organicen sus tareas.
+8H. Permet que els treballadors col·laborin, comparteixin informació i organitzin les seves tasques.
 
-9I. Los clientes pueden acceder a la página para realizar solicitudes o consultar posibles servicios y ventas.
+9I. Els clients poden accedir a la pàgina per a realitzar sol·licituds o consultar possibles serveis i vendes.
 
-### Quien utiliza el sistema 
+### Qui utilitza el sistema
 Actor
-1A.Administrador de sistemas	
-2B.Técnico de ciberseguridad
-3C.Trabajador de FerroNetwork
-4D.Director de la empresa	
-5E.Cliente	
-6F.Proveedores externos	
+1A.Administrador de sistemes
+2B.Tècnic de ciberseguretat
+3C.Treballador de FerroNetwork
+4D.Director de l'empresa
+5E.Client
+6F.Proveïdors externs
 
-Función
-1A.Gestiona servidores, usuarios y permisos.
-2B.Supervisa amenazas y protege la infraestructura.
-3C.Utiliza la intranet y las herramientas colaborativas.
-4D.Consulta información y supervisa el funcionamiento.
-5E.Accede a la web para realizar solicitudes o compras.
-6F.Proporcionan servicios como VPN, seguridad y almacenamiento cloud.
+Funció
+1A.Gestiona servidors, usuaris i permisos.
+2B.Supervisa amenaces i protegeix la infraestructura.
+3C.Utilitza la intranet i les eines col·laboratives.
+4D.Consulta informació i supervisa el funcionament.
+5E.Accedeix a la web per a realitzar sol·licituds o compres.
+6F.Proporcionen serveis com VPN, seguretat i emmagatzematge cloud.
