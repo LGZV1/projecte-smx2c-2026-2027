@@ -2,8 +2,9 @@
 
 ## Components:
 
-1A. Servidor d'intranet
+1A. Servidor d'intranet.
 2B. Base de dades
+
 3C. Servidor web
 4D. VPN Proton
 5E. Sistema de seguretat Huntress
