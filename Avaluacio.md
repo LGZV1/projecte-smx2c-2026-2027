@@ -24,7 +24,7 @@ Ponderacions:
   * 3 excel·lent: El lector entén perfectament de què estem parlant
 
 | Esborrany    | C1 | C2 | C3 | S1 | S2 | S3 | A1 | A2 | TOTAL |
-|--------------|----|----|----|----|----|----|----|----|-------|
+|--------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|------:|
 | FerroNetwork |  1 |  1 |  0 |  0 |  2 |  2 |  2 |  1 |    9  |
 | GymZero      |  2 |  2 |  2 |  1 |  2 |  1 |  1 |  1 |   12  |
 | RetroArcade  |  2 |  2 |  1 |  1 |  1 |  0 |  0 |  0 |    7  |
@@ -32,7 +32,7 @@ Ponderacions:
 | Katal        |  1 |  2 |  1 |  1 |  0 |  0 |  1 |  0 |    6  |
 
 | Sistema.md   | S1 | S2 | S3 | TOTAL |
-|--------------|----|----|----|-------|
+|--------------|:--:|:--:|:--:|------:|
 | FerroNetwork |  0 |  0 |  0 |    0  |
 | GymZero      |  0 |  0 |  0 |    0  |
 | RetroArcade  |  0 |  0 |  0 |    0  |
